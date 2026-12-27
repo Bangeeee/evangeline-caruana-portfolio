@@ -323,15 +323,7 @@ nav .links a.active {
   color: #9dcac7;
   text-transform: uppercase;
   letter-spacing: 1px;
-}
-footer {
-  background: #0b1b2b;
-  color: #aebbc6;
-  text-align: center;
-  padding: 24px;
-  font-size: 13px;
-}
-.js .reveal {
+}.js .reveal {
   opacity: 0;
   transform: translateY(24px);
   transition:
