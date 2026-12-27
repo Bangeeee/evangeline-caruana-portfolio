@@ -468,3 +468,32 @@ a.contact-item:hover {
     font-size: 14px;
   }
 }
+
+@media (max-width: 420px) {
+  nav .links {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+}
+
+@media (max-width: 360px) {
+  .wrap {
+    padding: 0 18px;
+  }
+  nav .links a {
+    font-size: 12px;
+  }
+  .contact-item {
+    gap: 10px;
+    padding: 14px 10px;
+  }
+  .ci {
+    flex-basis: 34px;
+    height: 34px;
+  }
+  .contact-item > span:last-child {
+    font-size: 12.5px;
+  }
+}
